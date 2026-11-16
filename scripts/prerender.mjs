@@ -37,13 +37,14 @@ const PARENT = {
 // redirects to www, so point structured data at the final URL.
 const absolute = (href) => href.replace(/^https:\/\/forgebylevelup\.com/, SITE);
 
-// Creator Residency length and fee, confirmed by Rahul on 23 Oct 2026. The
+// Creator Residency length confirmed by Rahul on 23 Oct 2026; fee INR 75,000
+// confirmed 16 Nov 2026. The
 // home page does not show the fee. Filmmaking and Writing fees vary by
 // edition, so they get no Offer.
 const courseExtras = {
   "Content Creation": {
     timeRequired: "P12D",
-    offers: { "@type": "Offer", category: "Paid", price: "85000", priceCurrency: "INR" },
+    offers: { "@type": "Offer", category: "Paid", price: "75000", priceCurrency: "INR" },
   },
 };
 
