@@ -2,6 +2,9 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
 import "./styles/forge.css";
+import { inject } from '@vercel/analytics';
+
+inject();
 
 const root = document.getElementById("root")!;
 
