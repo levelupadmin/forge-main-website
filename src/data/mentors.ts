@@ -123,7 +123,7 @@ export const mentors: Mentor[] = [
     highlights: [
       "AI Staff Product Manager building operational AI for multi-billion-dollar hospital systems",
       "Mentored 500+ professionals across tech, law, CA, and IAS",
-      "Leads the Operations pillar of the Forge AI Residency",
+      "Leads the Operations pillar of the Taqsha AI Residency",
     ],
   },
 ];

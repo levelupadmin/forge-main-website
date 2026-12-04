@@ -10,17 +10,19 @@ Contact: forge@leveluplearning.in
 
 ## Programs
 
-- [the Forge AI Residency](https://www.forgebylevelup.com/ai): An invite-only residency for founders, operators and business leaders. Five online sessions, then seven days on the ground, to ship a real AI product and an operations layer for your business. Dates and venue: https://www.forgebylevelup.com/ai/llms.txt
-- [the Forge Filmmaking Bootcamp](https://creators.forgebylevelup.com/filmmaking): Write, direct and shoot your own short film in 15 days (7 days online, 8 days offline), with mentors who have been nominated for the Emmys and made Netflix originals. The fee varies by season and edition, roughly INR 85,000 to 1,05,000.
-- [the Forge Creator Residency](https://creators.forgebylevelup.com/): An invite-only 12-day residency for founders and creators who want to build a personal brand through content on social media, making real content every day. Fee: INR 75,000.
-- [the Forge Writing Retreat](https://creators.forgebylevelup.com/writing): A 6-day residential retreat for screenwriters and authors, in a scenic destination, with bestselling authors and produced screenwriters as mentors. The fee varies by edition.
+- [the Taqsha AI Residency](https://www.forgebylevelup.com/ai): Learning partner: the Forge by LevelUp Learning. Powered by Taqsha by The Times of India. An invite-only residency for founders, operators and business leaders. Five online sessions, then seven days on the ground, to ship a real AI product and an operations layer for your business. Dates and venue: https://www.forgebylevelup.com/ai/llms.txt
+- [the Forge Filmmaking Bootcamp](https://creators.forgebylevelup.com/filmmaking): Write, direct and shoot your own short film in 15 days (online part, then 8 days in person in Goa), with mentors who have been nominated for the Emmys and made Netflix originals. Next edition: online January 24 to February 3 2027, in person February 6 to 13 2027. Fee: INR 1,05,000.
+- [the Forge Creator Residency](https://creators.forgebylevelup.com/): An invite-only 12-day residency for founders and creators who want to build a personal brand through content on social media, making real content every day. Fee: INR 75,000. Next editions in Goa: January 20 to 26 and March 13 to 19, 2027.
+- [the Forge Writing Retreat](https://creators.forgebylevelup.com/writing): A 6-day residential retreat for screenwriters and authors, in a scenic destination, with bestselling authors and produced screenwriters as mentors. Next editions: Coorg, February 23 to 28 2027 (INR 75,000) and Sri Lanka, April 5 to 10 2027 (INR 95,000).
 
 ## What alumni leave with
 
 - Filmmaking: a short film they made.
 - Creator: real content and a personal brand system.
 - Writing: a finished draft.
-- AI Residency: a working product and a live automation.
+- Taqsha AI Residency: a working product and a live automation.
+
+Checked against the program pages on 4 December 2026.
 
 ## Pages
 

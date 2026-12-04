@@ -13,8 +13,8 @@ export interface Program {
 export const programs: Program[] = [
   {
     tabLabel: "AI Residency",
-    title: "the Forge AI Residency",
-    description: "An invite-only residency for founders, operators, and business leaders who want to stop watching AI happen and start building with it. Five online sessions then seven days on the ground to ship a real AI product and an operations layer for your business, mentored by practicing builders who run their own businesses with AI every day.",
+    title: "the Taqsha AI Residency",
+    description: "An invite-only residency for founders, operators, and business leaders who want to stop watching AI happen and start building with it. Five online sessions then seven days on the ground to ship a real AI product and an operations layer for your business, mentored by practicing builders who run their own businesses with AI every day. Learning partner: the Forge by LevelUp Learning.",
     href: "https://forgebylevelup.com/ai",
     nextEditions: [],
     durationPills: ["5 Days Online", "7 Days Offline"],

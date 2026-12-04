@@ -12,7 +12,7 @@ export const faqs = [
   {
     question: 'What programs does the Forge run?',
     answer:
-      'Currently four: the Filmmaking Bootcamp, the Creator Residency, the Writing Retreat, and the Forge AI Residency for founders, operators, and marketers who want to actually build with AI tools.',
+      'Currently four: the Filmmaking Bootcamp, the Creator Residency, the Writing Retreat, and the Taqsha AI Residency (learning partner: the Forge by LevelUp Learning) for founders, operators, and marketers who want to actually build with AI tools.',
   },
   {
     question: 'Do I need prior experience?',
@@ -42,7 +42,7 @@ export const faqs = [
   {
     question: 'What do I actually leave with?',
     answer:
-      'It depends on the program. Filmmaking alumni leave with a short film they made. Creator alumni leave with real content and a personal brand system. Writing alumni leave with a finished draft. AI Residency alumni leave with a working product and a live automation. Real work, not notes.',
+      'It depends on the program. Filmmaking alumni leave with a short film they made. Creator alumni leave with real content and a personal brand system. Writing alumni leave with a finished draft. Taqsha AI Residency alumni leave with a working product and a live automation. Real work, not notes.',
   },
   {
     question: 'Why does this cost what it costs?',

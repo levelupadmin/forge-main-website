@@ -1,8 +1,10 @@
-# The Forge AI Residency
+# The Taqsha AI Residency
 
-The Forge AI Residency is a 7-day residential AI building program run by LevelUp Learning for founders, operators, and business leaders in India. Participants build a real AI product and an operations layer (automation, agent, RAG knowledge assistant, or voice agent) for their own business, and ship both by Demo Day.
+The Taqsha AI Residency is a 7-day residential AI building program for founders, operators, and business leaders in India. Participants build a real AI product and an operations layer (automation, agent, RAG knowledge assistant, or voice agent) for their own business, and ship both by Demo Day.
 
-The program URL is https://forgebylevelup.com/ai/. The organizer is LevelUp Learning (https://forgebylevelup.com, https://leveluplearning.in).
+Learning partner: the Forge by LevelUp Learning. Powered by Taqsha by The Times of India.
+
+The program URL is https://forgebylevelup.com/ai/. The program is run by LevelUp Learning through the Forge (https://forgebylevelup.com, https://leveluplearning.in).
 
 ## Edition 1, completed successfully
 
@@ -15,11 +17,15 @@ Edition 1 ran in Dharamshala and wrapped on July 5, 2026. All 17 builders shippe
 - Gautam Shankar (Journalist) shipped a newsroom dashboard that pulls Twitter, RSS, and wires, ranks stories by editorial criteria, and one-click generates copy for print, TV, digital, social, and broadcast.
 - Smitesh Panchal (Director of Global Implementation, Office Beacon) shipped an AI email assistant that reads 500+ incoming emails per day, classifies for action needed vs FYI vs ignore, and drafts template replies.
 
-## Edition 2, Dharamshala, November 2026 (completed)
+## Edition 2, Sri Lanka, September 2026 (completed)
 
-Edition 2 ran at Asia Spa Resort, McLeod Ganj, Dharamshala, November 19 to 25, 2026. Powered by Taqsha by The Times of India.
+Edition 2 ran in Sri Lanka in September 2026, with Taqsha by The Times of India.
 
-## Edition 3, Goa, January 2027
+## Edition 3, Dharamshala, November 2026 (completed)
+
+Edition 3 ran at Asia Spa Resort, McLeod Ganj, Dharamshala, November 19 to 25, 2026. Powered by Taqsha by The Times of India.
+
+## Edition 4, Goa, January 2027
 
 The next cohort runs in Goa. Applications are open at https://forgebylevelup.com/ai/.
 
@@ -68,12 +74,12 @@ Claude, Claude Code, n8n, Supabase, Vercel, Lovable, MCP servers, Higgsfield, El
 
 ## Ideal applicant
 
-The Forge AI Residency is designed for founders, operators, and business leaders aged 28 to 45 who already understand the basics of AI and want to move from watching content to building real products and automations inside their own business. Common applicant backgrounds include D2C founders, agency owners, service business operators, next-generation family business leaders, and directors at pharma, healthcare, fintech, and hospitality companies.
+The Taqsha AI Residency is designed for founders, operators, and business leaders aged 28 to 45 who already understand the basics of AI and want to move from watching content to building real products and automations inside their own business. Common applicant backgrounds include D2C founders, agency owners, service business operators, next-generation family business leaders, and directors at pharma, healthcare, fintech, and hospitality companies.
 
 ## Contact
 
 Applications: https://forgebylevelup.com/ai/
 Email: forge@leveluplearning.in
-Detailed brochure: https://forgebylevelup.com/ai/forge-ai-residency-brochure.pdf
+Detailed brochure (PDF): https://forgebylevelup.com/ai/forge-ai-residency-brochure.pdf
 
 Last updated: December 2026.

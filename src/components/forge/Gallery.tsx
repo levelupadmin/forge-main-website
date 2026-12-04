@@ -4,36 +4,36 @@ import { useIsMobile } from '@/hooks/use-mobile';
 import { X } from 'lucide-react';
 
 const row1 = [
-  { src: '/images/programs/filmmaking-5.jpg', alt: 'Filmmaking bootcamp — cinematic lighting setup' },
-  { src: '/images/programs/writing-1.jpg', alt: 'Writing Retreat — group photo' },
-  { src: '/images/programs/creators-1.jpg', alt: 'Creator Residency — content recording session' },
-  { src: '/images/programs/writing-3.jpg', alt: 'Writing Retreat — whiteboard session' },
-  { src: '/images/programs/filmmaking-8.jpg', alt: 'Filmmaking bootcamp — outdoor shoot' },
-  { src: '/images/programs/creators-2.jpg', alt: 'Creator Residency — group photo by the pool' },
-  { src: '/images/programs/ai-bts-1.jpg', alt: 'AI Residency — night build with live dashboards' },
-  { src: '/images/programs/ai-bts-4.jpg', alt: 'AI Residency — cohort under the glass canopy' },
+  { src: '/images/programs/filmmaking-5.jpg', alt: 'Filmmaking bootcamp, cinematic lighting setup' },
+  { src: '/images/programs/writing-1.jpg', alt: 'Writing Retreat, group photo' },
+  { src: '/images/programs/creators-1.jpg', alt: 'Creator Residency, content recording session' },
+  { src: '/images/programs/writing-3.jpg', alt: 'Writing Retreat, whiteboard session' },
+  { src: '/images/programs/filmmaking-8.jpg', alt: 'Filmmaking bootcamp, outdoor shoot' },
+  { src: '/images/programs/creators-2.jpg', alt: 'Creator Residency, group photo by the pool' },
+  { src: '/images/programs/ai-bts-1.jpg', alt: 'Taqsha AI Residency, night build with live dashboards' },
+  { src: '/images/programs/ai-bts-4.jpg', alt: 'Taqsha AI Residency, cohort under the glass canopy' },
 ];
 
 const row2 = [
-  { src: '/images/programs/creators-5.jpg', alt: 'Creator Residency — lighting workshop' },
-  { src: '/images/programs/writing-4.jpg', alt: 'Writing Retreat — writing outdoors' },
-  { src: '/images/programs/filmmaking-7.jpg', alt: 'Filmmaking bootcamp — hands-on camera work' },
-  { src: '/images/programs/writing-5.jpg', alt: 'Writing Retreat — indoor discussion' },
-  { src: '/images/programs/creators-6.jpg', alt: 'Creator Residency — vlogging in Ubud' },
-  { src: '/images/programs/writing-7.jpg', alt: 'Writing Retreat — outdoor workshop' },
-  { src: '/images/programs/ai-bts-2.jpg', alt: 'AI Residency — pods building on the terrace' },
-  { src: '/images/programs/ai-bts-5.jpg', alt: 'AI Residency — cohort at the river' },
+  { src: '/images/programs/creators-5.jpg', alt: 'Creator Residency, lighting workshop' },
+  { src: '/images/programs/writing-4.jpg', alt: 'Writing Retreat, writing outdoors' },
+  { src: '/images/programs/filmmaking-7.jpg', alt: 'Filmmaking bootcamp, hands-on camera work' },
+  { src: '/images/programs/writing-5.jpg', alt: 'Writing Retreat, indoor discussion' },
+  { src: '/images/programs/creators-6.jpg', alt: 'Creator Residency, vlogging in Ubud' },
+  { src: '/images/programs/writing-7.jpg', alt: 'Writing Retreat, outdoor workshop' },
+  { src: '/images/programs/ai-bts-2.jpg', alt: 'Taqsha AI Residency, pods building on the terrace' },
+  { src: '/images/programs/ai-bts-5.jpg', alt: 'Taqsha AI Residency, cohort at the river' },
 ];
 
 const row3 = [
-  { src: '/images/programs/creators-8.jpg', alt: 'Creator Residency — group selfie' },
-  { src: '/images/programs/filmmaking-6.jpg', alt: 'Filmmaking bootcamp — group photo' },
-  { src: '/images/programs/writing-8.jpg', alt: 'Writing Retreat — sunset session' },
-  { src: '/images/programs/creators-3.jpg', alt: 'Creator Residency — exploring nature' },
-  { src: '/images/programs/writing-2.jpg', alt: 'Writing Retreat — smiling outdoors' },
-  { src: '/images/programs/creators-4.jpg', alt: 'Creator Residency — outdoor mentoring' },
-  { src: '/images/programs/ai-bts-3.jpg', alt: 'AI Residency — building in the mountain mist' },
-  { src: '/images/programs/ai-bts-6.jpg', alt: 'AI Residency — cohort selfie in the mountains' },
+  { src: '/images/programs/creators-8.jpg', alt: 'Creator Residency, group selfie' },
+  { src: '/images/programs/filmmaking-6.jpg', alt: 'Filmmaking bootcamp, group photo' },
+  { src: '/images/programs/writing-8.jpg', alt: 'Writing Retreat, sunset session' },
+  { src: '/images/programs/creators-3.jpg', alt: 'Creator Residency, exploring nature' },
+  { src: '/images/programs/writing-2.jpg', alt: 'Writing Retreat, smiling outdoors' },
+  { src: '/images/programs/creators-4.jpg', alt: 'Creator Residency, outdoor mentoring' },
+  { src: '/images/programs/ai-bts-3.jpg', alt: 'Taqsha AI Residency, building in the mountain mist' },
+  { src: '/images/programs/ai-bts-6.jpg', alt: 'Taqsha AI Residency, cohort selfie in the mountains' },
 ];
 
 function MarqueeGalleryRow({ 
