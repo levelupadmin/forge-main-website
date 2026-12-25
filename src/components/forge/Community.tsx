@@ -192,8 +192,8 @@ export default function Community() {
         }} />
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: isMobile ? 12 : 16 }}>
-          <MarqueeRow members={communityRow1} duration={92} isMobile={isMobile} direction="left" />
-          <MarqueeRow members={communityRow2} duration={118} isMobile={isMobile} direction="right" />
+          <MarqueeRow members={communityRow1} duration={104} isMobile={isMobile} direction="left" />
+          <MarqueeRow members={communityRow2} duration={134} isMobile={isMobile} direction="right" />
         </div>
       </div>
 
