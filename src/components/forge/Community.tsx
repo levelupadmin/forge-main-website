@@ -20,7 +20,7 @@ const YouTubeIcon = () => (
 
 function MemberCard({ member, isMobile }: { member: CommunityMember; isMobile: boolean }) {
   const cardW = isMobile ? 160 : 200;
-  const cardH = isMobile ? 260 : 320;
+  const cardH = isMobile ? 300 : 344;
   const photoH = isMobile ? 180 : 220;
   const initials = member.name.split(' ').map(w => w[0]).join('').slice(0, 2);
 
@@ -49,7 +49,7 @@ function MemberCard({ member, isMobile }: { member: CommunityMember; isMobile: b
     >
       <div style={{ width: '100%', height: photoH, overflow: 'hidden', background: '#333333', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         {member.photo ? (
-          <img src={member.photo} alt={member.name} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }} />
+          <img src={member.photo} alt={member.name} loading="lazy" decoding="async" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }} />
         ) : (
           <span style={{ fontFamily: "'Open Sauce One', sans-serif", fontWeight: 700, fontSize: 24, color: 'rgba(255,255,255,0.3)' }}>{initials}</span>
         )}
@@ -58,10 +58,10 @@ function MemberCard({ member, isMobile }: { member: CommunityMember; isMobile: b
         <div style={{ fontFamily: "'Open Sauce One', sans-serif", fontWeight: 700, fontSize: isMobile ? 12 : 13, color: '#FFFFFF', lineHeight: 1.3, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
           {member.name}
         </div>
-        <div style={{ fontFamily: "'Open Sauce One', sans-serif", fontWeight: 400, fontSize: isMobile ? 10 : 11, color: 'rgba(255,255,255,0.42)', lineHeight: 1.4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+        <div style={{ fontFamily: "'Open Sauce One', sans-serif", fontWeight: 400, fontSize: isMobile ? 10 : 11, color: 'rgba(255,255,255,0.42)', lineHeight: 1.4, display: '-webkit-box', WebkitBoxOrient: 'vertical', WebkitLineClamp: member.socialUrl ? 2 : 4, overflow: 'hidden' }}>
           {member.designation}
         </div>
-        <div style={{ marginTop: 8, display: 'flex', alignItems: 'center', gap: 6 }}>
+        {member.socialUrl && <div style={{ marginTop: 8, display: 'flex', alignItems: 'center', gap: 6 }}>
           <a
             href={member.socialUrl}
             target="_blank"
@@ -84,7 +84,7 @@ function MemberCard({ member, isMobile }: { member: CommunityMember; isMobile: b
           >
             {member.socialType === 'youtube' ? <YouTubeIcon /> : <InstagramIcon />}
           </a>
-        </div>
+        </div>}
       </div>
     </div>
   );
@@ -192,8 +192,8 @@ export default function Community() {
         }} />
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: isMobile ? 12 : 16 }}>
-          <MarqueeRow members={communityRow1} duration={50} isMobile={isMobile} direction="left" />
-          <MarqueeRow members={communityRow2} duration={65} isMobile={isMobile} direction="right" />
+          <MarqueeRow members={communityRow1} duration={92} isMobile={isMobile} direction="left" />
+          <MarqueeRow members={communityRow2} duration={118} isMobile={isMobile} direction="right" />
         </div>
       </div>
 
