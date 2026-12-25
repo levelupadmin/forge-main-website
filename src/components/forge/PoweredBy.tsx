@@ -2,8 +2,8 @@ import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 const stats = [
-  { number: '750+', label: 'Dreamers' },
-  { number: '35+', label: 'Editions across the world' },
+  { number: '800+', label: 'Dreamers' },
+  { number: '48+', label: 'Editions across the world' },
   { number: '12', label: 'Cities Explored' },
 ];
 

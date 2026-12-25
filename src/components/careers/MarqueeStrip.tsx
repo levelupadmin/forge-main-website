@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 const stats = [
-  { number: '600+', label: 'Students through the Forge', highlight: false },
-  { number: '25+', label: 'Editions across 10 cities', highlight: true },
+  { number: '800+', label: 'Students through the Forge', highlight: false },
+  { number: '48+', label: 'Editions across 10 cities', highlight: true },
   { number: '30', label: 'People on the team', highlight: false },
   { number: '10+', label: 'Cities traveled', highlight: true },
   { number: '2 yrs', label: 'Of building the Forge', highlight: false },
